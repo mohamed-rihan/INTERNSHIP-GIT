@@ -1,5 +1,5 @@
 # INTERNSHIP-GIT
-GIT PRACTICE
+GIT PRACTICE(Loan EMI Calculation System)
 
 ## My Git Practice
 
